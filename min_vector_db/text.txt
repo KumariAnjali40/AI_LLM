@@ -1,0 +1,55 @@
+Roadmap
+Part 1: Foundation (Vector Database Basics)
+Lesson 1
+What is a vector?
+Store vectors
+Create a VectorDB class
+Insert vectors
+Update vectors
+Delete vectors
+Save metadata
+Print database
+Lesson 2
+Dot Product
+Euclidean Distance
+Cosine Similarity
+Why cosine is mostly used
+Implement all three ourselves
+Lesson 3
+
+Brute Force Search
+
+Query
+
+↓
+
+Compare
+
+↓
+
+Vector 1
+
+↓
+
+Vector 2
+
+↓
+
+Vector 3
+
+↓
+
+Return Top K
+
+Complexity
+
+O(N)
+Lesson 4
+
+Visualization
+
+Draw vectors
+
+Draw nearest neighbors
+
+Explain vector space

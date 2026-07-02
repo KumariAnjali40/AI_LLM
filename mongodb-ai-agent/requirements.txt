@@ -1,0 +1,5 @@
+pymongo[srv]>=4.10.1
+dnspython>=2.6.0
+python-dotenv==1.0.1
+ollama==0.4.4
+rich==13.9.4
